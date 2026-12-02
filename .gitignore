@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private research and source material
+/private/
+/.private-reviews/
+/results/
+/archives/
+/workdir/
+*.zip
+*.cbz
+*.rar
+*.cbr
+*.7z
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
